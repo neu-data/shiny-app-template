@@ -1,0 +1,10 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Renviron
+.env
+renv/library/
+renv/staging/
+rsconnect/
+data/*
+!data/.gitkeep
