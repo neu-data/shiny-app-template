@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg" alt="Neudata Consulting Ltd" width="100%" />
+<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg" alt="Chisqor Consulting Ltd" width="100%" />
 
-# Neudata Shiny app template
+# Chisqor Shiny app template
 
 **A branded, modular Shiny dashboard starter built on `bslib`.**
 
 ![R](https://img.shields.io/badge/R-Shiny-055F56?style=flat&logo=r&logoColor=white)
 ![bslib](https://img.shields.io/badge/bslib-Bootstrap%205-0B376C?style=flat&logo=bootstrap&logoColor=white)
-![Neudata](https://img.shields.io/badge/Neudata-brand-04242F?style=flat)
+![Chisqor](https://img.shields.io/badge/Chisqor-brand-04242F?style=flat)
 
 </div>
 
@@ -16,11 +16,11 @@
 
 ## What you get
 
-- **Navy navbar** with the Neudata logo, app name and teal underline
+- **Navy navbar** with the Chisqor logo, app name and teal underline
 - **Sidebar filters** on a light *mist* background
 - **Value boxes** in teal, blue and navy, with icons
-- **Cards** with teal header rules, full-screen toggles, a ggplot chart and a DT table in Neudata colours
-- **Neudata footer** with tagline, website and contact
+- **Cards** with teal header rules, full-screen toggles, a ggplot chart and a DT table in Chisqor colours
+- **Chisqor footer** with tagline, website and contact
 - **Module structure** (`R/mod_overview.R`) so new pages stay tidy
 
 ## Start a new app
@@ -43,11 +43,11 @@ shiny::runApp()
 ```
 ├── app.R              UI layout and server wiring — set APP_NAME here
 ├── R/
-│   ├── theme.R        Neudata bslib theme, ggplot theme, palette, brand + footer
+│   ├── theme.R        Chisqor bslib theme, ggplot theme, palette, brand + footer
 │   └── mod_overview.R Example module (filters, KPIs, chart, table)
 ├── www/
-│   ├── neudata.css    Brand styles (navbar, cards, tables, footer)
-│   └── neudata-logo.png
+│   ├── chisqor.css    Brand styles (navbar, cards, tables, footer)
+│   └── chisqor-logo.png
 └── data/              Local data — git-ignored
 ```
 
@@ -56,7 +56,7 @@ shiny::runApp()
 1. Change `APP_NAME` in `app.R`.
 2. Replace `airquality` in `R/mod_overview.R` with your data.
 3. Add pages by copying the module pattern: `mod_<name>.R` with `<name>_ui()` and `<name>_server()`, then add a `nav_panel()` in `app.R`.
-4. Use `theme_neudata()`, `scale_colour_neudata()` and `scale_fill_neudata()` for every plot.
+4. Use `theme_chisqor()`, `scale_colour_chisqor()` and `scale_fill_chisqor()` for every plot.
 
 ## Brand palette
 
@@ -72,7 +72,7 @@ Keep client data out of the repository: the `data/` folder is git-ignored. For d
 
 <div align="center">
 
-**Neudata Consulting Ltd** · *Insight. Impact. Innovation.*
-[www.neu-data.com](https://www.neu-data.com) · [contact@neu-data.com](mailto:contact@neu-data.com)
+**Chisqor Consulting Ltd** · *Insight. Impact. Innovation.*
+[chisqor.com](https://chisqor.com) · [info@chisqor.com](mailto:info@chisqor.com)
 
 </div>

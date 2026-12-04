@@ -22,19 +22,19 @@ overview_ui <- function(id) {
         title = "Mean ozone (ppb)",
         value = shiny::textOutput(ns("kpi_ozone")),
         showcase = bsicons::bs_icon("cloud-haze2"),
-        theme = bslib::value_box_theme(bg = neudata_cols[["teal"]], fg = "#fff")
+        theme = bslib::value_box_theme(bg = chisqor_cols[["teal"]], fg = "#fff")
       ),
       bslib::value_box(
         title = "Mean temperature (°F)",
         value = shiny::textOutput(ns("kpi_temp")),
         showcase = bsicons::bs_icon("thermometer-half"),
-        theme = bslib::value_box_theme(bg = neudata_cols[["blue"]], fg = "#fff")
+        theme = bslib::value_box_theme(bg = chisqor_cols[["blue"]], fg = "#fff")
       ),
       bslib::value_box(
         title = "Days observed",
         value = shiny::textOutput(ns("kpi_days")),
         showcase = bsicons::bs_icon("calendar3"),
-        theme = bslib::value_box_theme(bg = neudata_cols[["navy"]], fg = "#fff")
+        theme = bslib::value_box_theme(bg = chisqor_cols[["navy"]], fg = "#fff")
       )
     ),
     bslib::layout_columns(
@@ -72,11 +72,11 @@ overview_server <- function(id) {
         ggplot2::geom_point(size = 2.5, alpha = 0.8, na.rm = TRUE) +
         ggplot2::geom_smooth(
           ggplot2::aes(group = 1), method = "loess", formula = y ~ x,
-          colour = neudata_cols[["navy"]], fill = neudata_cols[["mist"]], na.rm = TRUE
+          colour = chisqor_cols[["navy"]], fill = chisqor_cols[["mist"]], na.rm = TRUE
         ) +
-        scale_colour_neudata(name = NULL) +
+        scale_colour_chisqor(name = NULL) +
         ggplot2::labs(x = "Temperature (°F)", y = "Ozone (ppb)") +
-        theme_neudata()
+        theme_chisqor()
     }, res = 96)
 
     output$table <- DT::renderDT({

@@ -1,7 +1,7 @@
-# Neudata brand theme for Shiny (bslib) and ggplot2
-# Palette sampled from the Neudata logo — see https://github.com/neu-data/.github/blob/main/BRAND.md
+# Chisqor brand theme for Shiny (bslib) and ggplot2
+# Palette sampled from the Chisqor logo — see https://github.com/neu-data/.github/blob/main/BRAND.md
 
-neudata_cols <- c(
+chisqor_cols <- c(
   teal       = "#055F56",
   blue       = "#0B376C",
   navy       = "#04242F",
@@ -11,63 +11,63 @@ neudata_cols <- c(
   mist       = "#EAF2F5"
 )
 
-neudata_bs_theme <- function() {
+chisqor_bs_theme <- function() {
   bslib::bs_theme(
     version = 5,
-    primary = neudata_cols[["teal"]],
-    secondary = neudata_cols[["blue"]],
-    info = neudata_cols[["blue"]],
-    success = neudata_cols[["teal"]],
+    primary = chisqor_cols[["teal"]],
+    secondary = chisqor_cols[["blue"]],
+    info = chisqor_cols[["blue"]],
+    success = chisqor_cols[["teal"]],
     fg = "#1F2D33",
     bg = "#FFFFFF",
     base_font = bslib::font_collection("Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"),
     heading_font = bslib::font_collection("Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"),
-    "navbar-bg" = neudata_cols[["navy"]],
-    "link-color" = neudata_cols[["blue"]],
-    "headings-color" = neudata_cols[["navy"]],
+    "navbar-bg" = chisqor_cols[["navy"]],
+    "link-color" = chisqor_cols[["blue"]],
+    "headings-color" = chisqor_cols[["navy"]],
     "border-radius" = "0.5rem"
   )
 }
 
-theme_neudata <- function(base_size = 13) {
+theme_chisqor <- function(base_size = 13) {
   ggplot2::theme_minimal(base_size = base_size) +
     ggplot2::theme(
-      plot.title       = ggplot2::element_text(face = "bold", colour = neudata_cols[["navy"]]),
-      plot.subtitle    = ggplot2::element_text(colour = neudata_cols[["teal"]]),
-      axis.title       = ggplot2::element_text(colour = neudata_cols[["navy"]]),
+      plot.title       = ggplot2::element_text(face = "bold", colour = chisqor_cols[["navy"]]),
+      plot.subtitle    = ggplot2::element_text(colour = chisqor_cols[["teal"]]),
+      axis.title       = ggplot2::element_text(colour = chisqor_cols[["navy"]]),
       panel.grid.minor = ggplot2::element_blank(),
       legend.position  = "bottom"
     )
 }
 
-scale_colour_neudata <- function(...) {
-  ggplot2::scale_colour_manual(values = unname(neudata_cols[1:6]), ...)
+scale_colour_chisqor <- function(...) {
+  ggplot2::scale_colour_manual(values = unname(chisqor_cols[1:6]), ...)
 }
 
-scale_fill_neudata <- function(...) {
-  ggplot2::scale_fill_manual(values = unname(neudata_cols[1:6]), ...)
+scale_fill_chisqor <- function(...) {
+  ggplot2::scale_fill_manual(values = unname(chisqor_cols[1:6]), ...)
 }
 
 # Navbar brand: logo + app name
-neudata_brand <- function(app_name) {
+chisqor_brand <- function(app_name) {
   htmltools::tags$span(
-    class = "neudata-brand",
-    htmltools::tags$img(src = "neudata-logo.png", alt = "Neudata"),
-    htmltools::tags$span(class = "neudata-app-name", app_name)
+    class = "chisqor-brand",
+    htmltools::tags$img(src = "chisqor-logo.png", alt = "Chisqor"),
+    htmltools::tags$span(class = "chisqor-app-name", app_name)
   )
 }
 
-neudata_footer <- function() {
+chisqor_footer <- function() {
   htmltools::tags$footer(
-    class = "neudata-footer",
+    class = "chisqor-footer",
     htmltools::tags$span(
-      htmltools::tags$strong("Neudata Consulting Ltd"), " · ",
+      htmltools::tags$strong("Chisqor Consulting Ltd"), " · ",
       htmltools::tags$em("Insight. Impact. Innovation.")
     ),
     htmltools::tags$span(
-      htmltools::tags$a(href = "https://www.neu-data.com", target = "_blank", "www.neu-data.com"),
+      htmltools::tags$a(href = "https://chisqor.com", target = "_blank", "chisqor.com"),
       " · ",
-      htmltools::tags$a(href = "mailto:contact@neu-data.com", "contact@neu-data.com")
+      htmltools::tags$a(href = "mailto:info@chisqor.com", "info@chisqor.com")
     )
   )
 }
